@@ -581,8 +581,8 @@ items:
   standalone_post_ids:
   - daily-ugc-fresh-data-tg
   - daily-ugc-fresh-data-vk
-  fact_checked_at: '2026-10-15'
-  fact_review_due: '2026-11-30'
+  fact_checked_at: '2026-11-30'
+  fact_review_note: briefs/2026-11-30-fact-review.md
 - id: video-author-markup
   status: approved
   topic: 'У видео на сайте тоже есть автор: что проверить в VideoObject'
