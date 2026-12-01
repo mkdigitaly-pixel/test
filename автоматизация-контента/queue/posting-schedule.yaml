@@ -855,7 +855,8 @@ slots:
   time: '12:00'
   action: publish_dzen
   campaign_id: ugc-fresh-data
-  status: scheduled
+  status: done
+  completed_at: '2026-12-01T12:04:45.332099+05:00'
 - date: '2026-12-04'
   time: '12:00'
   action: publish_dzen
