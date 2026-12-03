@@ -605,8 +605,8 @@ items:
   standalone_post_ids:
   - daily-video-author-markup-tg
   - daily-video-author-markup-vk
-  fact_checked_at: '2026-10-15'
-  fact_review_due: '2026-12-03'
+  fact_checked_at: '2026-12-03'
+  fact_review_note: briefs/2026-12-03-fact-review.md
 - id: maps-new-customers
   status: approved
   topic: Карты приносят маршруты или клиентов? Как читать кейс локального продвижения
