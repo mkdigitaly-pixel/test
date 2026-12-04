@@ -589,7 +589,7 @@ items:
   dzen_published_at: '2026-12-01T12:05:47.209149+05:00'
   dzen_url_verified_at: '2026-12-02T04:20:32.601919+00:00'
 - id: video-author-markup
-  status: approved
+  status: published
   topic: 'У видео на сайте тоже есть автор: что проверить в VideoObject'
   editorial_topic_id: P12
   dzen_url: ''
@@ -608,6 +608,10 @@ items:
   fact_checked_at: '2026-12-03'
   fact_review_note: briefs/2026-12-03-fact-review.md
   blog_published_at: '2026-12-04T07:04:32+00:00'
+  dzen_rss_pending: true
+  dzen_html_path: articles/dzen/html/2026-12-04-video-author-markup.html
+  dzen_feed_url: https://blog.mkekspert.ru/dzen-feed.xml
+  dzen_published_at: '2026-12-04T12:05:29.954403+05:00'
 - id: maps-new-customers
   status: approved
   topic: Карты приносят маршруты или клиентов? Как читать кейс локального продвижения

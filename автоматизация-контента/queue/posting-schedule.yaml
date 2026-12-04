@@ -861,7 +861,8 @@ slots:
   time: '12:00'
   action: publish_dzen
   campaign_id: video-author-markup
-  status: scheduled
+  status: done
+  completed_at: '2026-12-04T12:04:32.336821+05:00'
 - date: '2026-12-08'
   time: '12:00'
   action: publish_dzen
