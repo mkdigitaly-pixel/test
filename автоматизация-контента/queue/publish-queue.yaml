@@ -607,6 +607,7 @@ items:
   - daily-video-author-markup-vk
   fact_checked_at: '2026-12-03'
   fact_review_note: briefs/2026-12-03-fact-review.md
+  blog_published_at: '2026-12-04T07:04:32+00:00'
 - id: maps-new-customers
   status: approved
   topic: Карты приносят маршруты или клиентов? Как читать кейс локального продвижения
