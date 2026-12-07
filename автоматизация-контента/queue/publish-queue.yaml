@@ -630,8 +630,8 @@ items:
   standalone_post_ids:
   - daily-maps-new-customers-tg
   - daily-maps-new-customers-vk
-  fact_checked_at: '2026-10-15'
-  fact_review_due: '2026-12-07'
+  fact_checked_at: '2026-12-07'
+  fact_review_note: briefs/2026-12-07-fact-review.md
 - id: llms-txt-limits
   status: approved
   topic: 'Нужен ли сайту llms.txt: где заканчиваются обещания GEO'
