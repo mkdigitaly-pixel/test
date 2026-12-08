@@ -867,7 +867,8 @@ slots:
   time: '12:00'
   action: publish_dzen
   campaign_id: maps-new-customers
-  status: scheduled
+  status: done
+  completed_at: '2026-12-08T12:04:32.170574+05:00'
 - date: '2026-12-11'
   time: '12:00'
   action: publish_dzen
