@@ -655,8 +655,8 @@ items:
   standalone_post_ids:
   - daily-llms-txt-limits-tg
   - daily-llms-txt-limits-vk
-  fact_checked_at: '2026-10-15'
-  fact_review_due: '2026-12-10'
+  fact_checked_at: '2026-12-10'
+  fact_review_note: briefs/2026-12-10-fact-review.md
 - id: b2b-wholesale-retail
   status: published
   topic: В рекламе — опт, в заявках — одна штука. Что проверить в Яндекс Директе
