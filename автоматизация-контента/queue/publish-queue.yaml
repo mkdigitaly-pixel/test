@@ -639,7 +639,7 @@ items:
   dzen_published_at: '2026-12-08T12:05:09.136629+05:00'
   dzen_url_verified_at: '2026-12-09T04:51:56.521788+00:00'
 - id: llms-txt-limits
-  status: approved
+  status: published
   topic: 'Нужен ли сайту llms.txt: где заканчиваются обещания GEO'
   editorial_topic_id: P14
   dzen_url: ''
@@ -658,6 +658,10 @@ items:
   fact_checked_at: '2026-12-10'
   fact_review_note: briefs/2026-12-10-fact-review.md
   blog_published_at: '2026-12-11T07:04:32+00:00'
+  dzen_rss_pending: true
+  dzen_html_path: articles/dzen/html/2026-12-11-llms-txt-limits.html
+  dzen_feed_url: https://blog.mkekspert.ru/dzen-feed.xml
+  dzen_published_at: '2026-12-11T12:05:26.966760+05:00'
 - id: b2b-wholesale-retail
   status: published
   topic: В рекламе — опт, в заявках — одна штука. Что проверить в Яндекс Директе
