@@ -1,0 +1,29 @@
+{
+  "checked_at": "2026-12-02T04:20:32.601919+00:00",
+  "campaign_id": "ugc-fresh-data",
+  "title": "UGC Fresh Data: кому подходит программа Google для пользовательского контента",
+  "blog": {
+    "url": "https://blog.mkekspert.ru/articles/ugc-fresh-data.html",
+    "http_status": 200,
+    "full_title_match": true,
+    "blog_published_at": "2026-12-01T07:04:45+00:00",
+    "date_preserved": true
+  },
+  "rss": {
+    "url": "https://blog.mkekspert.ru/dzen-feed.xml",
+    "http_status": 200,
+    "matching_items": 1,
+    "guid": "mkekspert-dzen-ugc-fresh-data",
+    "pubDate": "Tue, 01 Dec 2026 07:04:45 +0000"
+  },
+  "dzen": {
+    "export_url": "https://dzen.ru/api/v3/launcher/export?channel_name=klientyandtrafik",
+    "http_status": 200,
+    "exact_title_matches": 1,
+    "url": "https://dzen.ru/a/aw5x4TTgv3nknM3I",
+    "dzen_rss_pending": false,
+    "verified_at": "2026-12-02T04:20:32.601919+00:00"
+  },
+  "new_sends": 0,
+  "teasers_enabled": false
+}

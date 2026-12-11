@@ -1,0 +1,40 @@
+{
+  "checked_at": "2026-12-03T04:10:13.084007+00:00",
+  "campaign_id": "video-author-markup",
+  "scheduled_dzen": "2026-12-04T12:00:00+05:00",
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/video",
+      "type": "official_current_documentation",
+      "verified": "creator или author: человек или организация, создавшие или опубликовавшие видео; свойства рекомендованы. name, thumbnailUrl и uploadDate обязательны; uploadDate относится к первой публикации видео."
+    },
+    {
+      "url": "https://developers.google.com/search/updates",
+      "type": "official_documentation_changelog",
+      "event_date": "2026-09-24",
+      "verified": "Добавление сведений о поддержке creator и author, не новая декабрьская функция."
+    },
+    {
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+      "type": "official_current_guidelines",
+      "verified": "Корректная разметка не гарантирует показ в поиске."
+    }
+  ],
+  "changes": [
+    "Обновлена дата проверки и снят выполненный due.",
+    "Уточнены свойства автора и первой публикации по официальной документации.",
+    "Повторяющиеся «я бы» заменены прямыми действиями; использована е. Утвержденные заголовок, тема, слот и обложка сохранены."
+  ],
+  "article_sha256": "8ba33ffc8594478740db5b266e752086482a0009c34f2c139ec0e6616dc51227",
+  "teasers_enabled": false,
+  "published_early": false,
+  "verification": {
+    "network_free_dry_run": "passed",
+    "queue_and_rss_unchanged": true,
+    "sources_preserved_in_html": true,
+    "title_and_slot_preserved": true,
+    "cover_unchanged": true,
+    "editorial_review": "passed",
+    "scanner": "unavailable: razdel missing; uvx absent; manual review performed"
+  }
+}
