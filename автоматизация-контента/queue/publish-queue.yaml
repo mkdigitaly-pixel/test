@@ -427,11 +427,11 @@ items:
   standalone_post_ids:
   - daily-ai-content-labels-tg
   - daily-ai-content-labels-vk
-  fact_checked_at: '2026-10-15'
-  fact_review_due: '2026-12-14'
+  fact_checked_at: '2026-12-14'
   replaces_draft_id: season-demand-check
   rescheduled_from: '2026-11-10T12:00:00+05:00'
   rescheduled_reason: Пауза с 3 по 13 ноября 2026. Материал перенесен на будущий слот.
+  fact_review_note: briefs/2026-12-14-fact-review.md
 - id: market-benchmark-check
   status: approved
   topic: 'Трафик снизился: проблема сайта или всей ниши?'
