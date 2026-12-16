@@ -74,7 +74,12 @@
     "parent": "25b14984ba878bb29061e2912124b8ac067ed1d0",
     "page_sha256": "0201e8a169820ab8151972452c8a89c91d622e8d0015dd1da4ee52d55cdb9df6",
     "only_target_page_changed": true,
-    "public_verification": "pending"
+    "public_verification": "passed",
+    "verified_at": "2026-12-16T09:10:25.327695+00:00",
+    "http_status": 200,
+    "source_footer_absent": true,
+    "public_page_sha256": "0201e8a169820ab8151972452c8a89c91d622e8d0015dd1da4ee52d55cdb9df6",
+    "commit_verified": true
   },
   "dzen": {
     "url": "https://dzen.ru/a/ayDnTMhpqGXsWzqa",
