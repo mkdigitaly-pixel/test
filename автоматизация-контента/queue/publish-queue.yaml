@@ -455,11 +455,11 @@ items:
   standalone_post_ids:
   - daily-market-benchmark-check-tg
   - daily-market-benchmark-check-vk
-  fact_checked_at: '2026-10-15'
-  fact_review_due: '2026-12-17'
+  fact_checked_at: '2026-12-17'
   replaces_draft_id: repeat-client-ads
   rescheduled_from: '2026-11-13T12:00:00+05:00'
   rescheduled_reason: Пауза с 3 по 13 ноября 2026. Материал перенесен на будущий слот.
+  fact_review_note: briefs/2026-12-17-fact-review.md
 - id: safari-attribution
   status: published
   topic: Почему повторная покупка с iPhone может менять картину эффективности SEO
