@@ -1180,9 +1180,10 @@ slots:
   time: '12:00'
   action: publish_dzen
   campaign_id: market-benchmark-check
-  status: scheduled
+  status: done
   rescheduled_from: '2026-11-13T12:00:00+05:00'
   rescheduled_reason: Пауза с 3 по 13 ноября 2026. Материал перенесен на будущий слот.
+  completed_at: '2026-12-18T12:04:32.303542+05:00'
 - date: '2026-11-13'
   time: '18:00'
   action: publish_tg_post
