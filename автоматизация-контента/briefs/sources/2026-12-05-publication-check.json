@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-12-05T04:21:51.850435+00:00",
+  "campaign_id": "video-author-markup",
+  "title": "У видео на сайте тоже есть автор: что проверить в VideoObject",
+  "blog": {
+    "url": "https://blog.mkekspert.ru/articles/video-author-markup.html",
+    "http_status": 200,
+    "full_title_match": true,
+    "blog_published_at": "2026-12-04T07:04:32+00:00",
+    "date_preserved": true
+  },
+  "rss": {
+    "url": "https://blog.mkekspert.ru/dzen-feed.xml",
+    "http_status": 200,
+    "matching_items": 1,
+    "guid": "mkekspert-dzen-video-author-markup",
+    "pubDate": "Fri, 04 Dec 2026 07:04:32 +0000",
+    "title_match": true
+  },
+  "dzen": {
+    "export_url": "https://dzen.ru/api/v3/launcher/export?channel_name=klientyandtrafik",
+    "http_status": 200,
+    "exact_title_matches": 1,
+    "url": "https://dzen.ru/a/axJm2SaAsBK9YxJJ",
+    "dzen_rss_pending": false,
+    "verified_at": "2026-12-05T04:21:51.850435+00:00"
+  },
+  "new_sends": 0,
+  "teasers_enabled": false
+}

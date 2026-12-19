@@ -1,0 +1,37 @@
+{
+  "checked_at": "2026-12-07T04:36:40.735549+00:00",
+  "campaign_id": "maps-new-customers",
+  "scheduled_dzen": "2026-12-08T12:00:00+05:00",
+  "sources": [
+    {
+      "url": "https://b2b.yandex.ru/adv/solutions/cases/prodvizhenie-v-yandeks-kartah-dostavki-sushi-i-rollov-mybox",
+      "type": "official_published_case",
+      "publication_date": "2026-10-06",
+      "campaign_period": {
+        "from": "2025-12",
+        "through": "2026-03"
+      },
+      "verified": "Платное Приоритетное размещение в Картах; задачи по новым клиентам и стоимости привлечения. База сравнения: мобильное продвижение, основной перфоманс-канал MYBOX."
+    }
+  ],
+  "changes": [
+    "Обновлена дата проверки и снят выполненный due.",
+    "Уточнены дата публикации и база сравнения по первоисточнику.",
+    "Повторяющиеся «я бы» заменены прямыми действиями; использована е. Заголовок, тема, слот и обложка сохранены."
+  ],
+  "article_sha256": "1ef83cca2144e6a6cddd3b670caf01e956f663249e4c8ce0d7f33dc961ecea1a",
+  "teasers_enabled": false,
+  "published_early": false,
+  "case_attribution": "MYBOX, published by Yandex; not Maria case",
+  "independent_crm_verification": false,
+  "new_case_percentages_added": false,
+  "verification": {
+    "network_free_dry_run": "passed",
+    "queue_and_rss_unchanged": true,
+    "source_preserved_in_html": true,
+    "title_and_slot_preserved": true,
+    "cover_unchanged": true,
+    "editorial_review": "passed",
+    "scanner": "unavailable: razdel missing; uvx absent; manual review performed"
+  }
+}

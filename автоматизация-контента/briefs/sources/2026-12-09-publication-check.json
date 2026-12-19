@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-12-09T04:51:56.521788+00:00",
+  "campaign_id": "maps-new-customers",
+  "title": "Карты приносят маршруты или клиентов? Как читать кейс локального продвижения",
+  "blog": {
+    "url": "https://blog.mkekspert.ru/articles/maps-new-customers.html",
+    "http_status": 200,
+    "full_title_match": true,
+    "blog_published_at": "2026-12-08T07:04:32+00:00"
+  },
+  "rss": {
+    "url": "https://blog.mkekspert.ru/dzen-feed.xml",
+    "http_status": 200,
+    "matching_items": 1,
+    "guid": "mkekspert-dzen-maps-new-customers",
+    "pubDate": "Tue, 08 Dec 2026 07:04:32 +0000",
+    "title_match": true
+  },
+  "dzen": {
+    "export_url": "https://dzen.ru/api/v3/launcher/export?channel_name=klientyandtrafik",
+    "http_status": 200,
+    "exact_title_matches": 1,
+    "url": "https://dzen.ru/a/axesscd-fTJL-mmz",
+    "dzen_rss_pending": false,
+    "verified_at": "2026-12-09T04:51:56.521788+00:00"
+  },
+  "new_sends": 0,
+  "teasers_enabled": false,
+  "original_dates_preserved": true
+}
