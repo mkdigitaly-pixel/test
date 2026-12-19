@@ -1,0 +1,45 @@
+{
+  "checked_at": "2026-12-19T03:59:47.497192+00:00",
+  "campaign_id": "market-benchmark-check",
+  "title": "Трафик снизился: проблема сайта или всей ниши?",
+  "scheduled_dzen": "2026-12-18T12:00:00+05:00",
+  "blog_published_at": "2026-12-18T07:04:32+00:00",
+  "blog": {
+    "url": "https://blog.mkekspert.ru/articles/market-benchmark-check.html",
+    "http_status": 200,
+    "response_sha256": "571ed12703e00a6c2ea315919c71d98a60bf3d54f353464bd7c61d9ed96742bd",
+    "full_title_present": true,
+    "source_footer_absent": true,
+    "review_note_absent": true
+  },
+  "rss": {
+    "url": "https://blog.mkekspert.ru/dzen-feed.xml",
+    "http_status": 200,
+    "response_sha256": "ae60612f6fcedbe420b393bc8eb9a193ce5e684406f124cad5e18a0769746e47",
+    "matching_guid_count": 1,
+    "items": [
+      {
+        "guid": "mkekspert-dzen-market-benchmark-check",
+        "title": "Трафик снизился: проблема сайта или всей ниши?",
+        "link": "https://blog.mkekspert.ru/articles/market-benchmark-check.html",
+        "pubDate": "Fri, 18 Dec 2026 07:04:32 +0000"
+      }
+    ],
+    "source_footer_absent": true
+  },
+  "dzen": {
+    "url": "",
+    "dzen_rss_pending": true,
+    "verification": "not_confirmed",
+    "network_requests": 0,
+    "note": "Проверка сайта и редактора не выполнялась ввиду ранее установленного ограничения доступа; RSS не считается подтверждением выхода в канале."
+  },
+  "new_sends": 0,
+  "teasers_enabled": false,
+  "original_dates_preserved": true,
+  "queues_unchanged": true,
+  "material_sha256": {
+    "articles/dzen/articles/2026-11-13-market-benchmark-check.md": "f871c2acd5584f10915d39b27b0ef139e8347dc94c1da79a23ba97e8c519d86e",
+    "assets/covers/market-benchmark-check.jpg": "020aa00ac18eab331e55c2f6b73b3b6891f267b7be4e1d6beac195045e45868e"
+  }
+}
