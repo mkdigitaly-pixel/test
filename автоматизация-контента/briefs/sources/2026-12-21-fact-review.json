@@ -1,0 +1,50 @@
+{
+  "checked_at": "2026-12-21T03:47:55.561473+00:00",
+  "campaign_id": "factory-direct",
+  "sources": [
+    {
+      "url": "https://yandex.ru/support/direct/ru/statistics/library/search-queries",
+      "http_status": 200,
+      "response_sha256": "ddafd2d0c1b894c5f5f7c1cf0c5832726445cd057f31ac7829b9e2eda71fb986",
+      "claims": [
+        "Отчет показывает поисковые запросы, по которым были показаны объявления.",
+        "Строка «Другие поисковые запросы» агрегирует часть запросов; все запросы отдельно недоступны."
+      ]
+    },
+    {
+      "url": "https://b2b.yandex.ru/adv/edu/materials/marketing-promyshlennogo-oborudovaniya",
+      "http_status": 200,
+      "response_sha256": "0afb50a605c138ebbd4b42b1fa87f2af63a3335bccde4805f7b2db29a4501fba",
+      "claims": [
+        "Для заказного промышленного оборудования важны компетенции, технические сведения, примеры, сроки и возможность связаться со специалистом.",
+        "Продвижение связано с обработкой обращений и работой продаж; результат не гарантирован рекламой."
+      ]
+    }
+  ],
+  "scheduled_dzen": "2026-12-22T12:00:00+05:00",
+  "fact_checked_at": "2026-12-21",
+  "completed_fact_review_due": "2026-12-21",
+  "article_sha256_before": "a79fc4f540e7b6686f9d0ca2060197de3d6e249b60e234763375751098ac31e5",
+  "article_sha256": "b35eeaf14d18f4f63031b5b75184ae3b275bd6b54afb138b91d5f44342dc1986",
+  "cover_sha256": "bf9c8550671735e5d80954394696fe2440bf89e7dd98caaf6b198d039751c22d",
+  "teasers_enabled": false,
+  "published_early": false,
+  "source_archive": "briefs/sources/2026-12-16-editorial-notes-removal.json",
+  "changes": [
+    "Дата проверки обновлена, выполненный due снят с указанием брифа.",
+    "Два оборота «я бы» заменены действиями; исправлено сочетание «одну продукцию».",
+    "Заголовок, условный пример, полезные ссылки, оговорки, обложка и слот сохранены."
+  ],
+  "verification": {
+    "network_free_dry_run": "passed",
+    "all_four_queues_and_rss_unchanged_during_dry_run": true,
+    "other_queue_rows_unchanged": true,
+    "public_service_footer_absent": true,
+    "title_and_slot_preserved": true,
+    "conditional_example_preserved": true,
+    "cover_unchanged": true,
+    "editorial_review": "passed: review_factory_article; local wording fixed",
+    "scanner": "unavailable: razdel missing; uvx absent; manual review performed",
+    "html_sha256": "607874cc3eb8057595322eb6448473a7f3d8b89afa92223608acfb1a55079665"
+  }
+}
