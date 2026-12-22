@@ -749,6 +749,7 @@ items:
   standalone_post_ids:
   - daily-factory-direct-tg
   - daily-factory-direct-vk
+  blog_published_at: '2026-12-22T07:04:32+00:00'
 - id: direct-no-leads
   status: approved
   topic: Яндекс Директ работает, а заявок нет. Что проверить в первую очередь
