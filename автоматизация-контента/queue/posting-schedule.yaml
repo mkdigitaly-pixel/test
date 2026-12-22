@@ -1263,8 +1263,9 @@ slots:
 - date: '2026-12-22'
   time: '12:00'
   action: publish_dzen
-  status: scheduled
+  status: done
   campaign_id: factory-direct
+  completed_at: '2026-12-22T12:04:31.931455+05:00'
 - date: '2026-11-18'
   time: '18:00'
   action: publish_tg_post
