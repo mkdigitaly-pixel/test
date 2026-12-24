@@ -442,7 +442,7 @@ items:
   status: published
   topic: 'Трафик снизился: проблема сайта или всей ниши?'
   editorial_topic_id: P06
-  dzen_url: ''
+  dzen_url: https://dzen.ru/media/id/69354783bb5e02380119f31f/6b24dbc3c77e7d324b49e045
   dzen_article: articles/dzen/articles/2026-11-13-market-benchmark-check.md
   cover: assets/covers/market-benchmark-check.jpg
   scheduled_dzen: '2026-12-18T12:00:00+05:00'
@@ -461,7 +461,8 @@ items:
   rescheduled_reason: Пауза с 3 по 13 ноября 2026. Материал перенесен на будущий слот.
   fact_review_note: briefs/2026-12-17-fact-review.md
   blog_published_at: '2026-12-18T07:04:32+00:00'
-  dzen_rss_pending: true
+  dzen_rss_pending: false
+  dzen_confirmation_note: briefs/2026-12-24-dzen-export-confirmation.md
   dzen_html_path: articles/dzen/html/2026-11-13-market-benchmark-check.html
   dzen_feed_url: https://blog.mkekspert.ru/dzen-feed.xml
   dzen_published_at: '2026-12-18T12:05:29.556563+05:00'
@@ -740,7 +741,7 @@ items:
   approval_source: Мария, ответ «норм» на три темы, заголовки и обложки 13 ноября
     2026
   fact_checked_at: '2026-12-21'
-  dzen_url: ''
+  dzen_url: https://dzen.ru/media/id/69354783bb5e02380119f31f/6b2a21e321694766659a2d27
   dzen_article: articles/dzen/articles/2026-12-22-factory-direct.md
   scheduled_dzen: '2026-12-22T12:00:00+05:00'
   fact_review_note: briefs/2026-12-21-fact-review.md
@@ -750,7 +751,8 @@ items:
   - daily-factory-direct-tg
   - daily-factory-direct-vk
   blog_published_at: '2026-12-22T07:04:32+00:00'
-  dzen_rss_pending: true
+  dzen_rss_pending: false
+  dzen_confirmation_note: briefs/2026-12-24-dzen-export-confirmation.md
   dzen_html_path: articles/dzen/html/2026-12-22-factory-direct.html
   dzen_feed_url: https://blog.mkekspert.ru/dzen-feed.xml
   dzen_published_at: '2026-12-22T12:05:29.384065+05:00'
