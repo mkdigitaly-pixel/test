@@ -757,7 +757,7 @@ items:
   dzen_feed_url: https://blog.mkekspert.ru/dzen-feed.xml
   dzen_published_at: '2026-12-22T12:05:29.384065+05:00'
 - id: direct-no-leads
-  status: approved
+  status: published
   topic: Яндекс Директ работает, а заявок нет. Что проверить в первую очередь
   editorial_topic_id: CM02
   cover: assets/covers/direct-no-leads-wide.jpg
@@ -776,6 +776,10 @@ items:
   - daily-direct-no-leads-tg
   - daily-direct-no-leads-vk
   blog_published_at: '2026-12-25T07:04:32+00:00'
+  dzen_rss_pending: true
+  dzen_html_path: articles/dzen/html/2026-12-25-direct-no-leads.html
+  dzen_feed_url: https://blog.mkekspert.ru/dzen-feed.xml
+  dzen_published_at: '2026-12-25T12:05:20.708070+05:00'
 - id: direct-first-budget
   status: approved
   topic: Как посчитать бюджет на первый запуск Яндекс Директа
