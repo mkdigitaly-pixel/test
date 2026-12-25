@@ -1,0 +1,94 @@
+{
+  "checked_at": "2026-12-16T09:09:07.537915+00:00",
+  "user_instruction": "вот свои мысли писать не надо",
+  "scope": "Удален приведенный служебный блок из текущего файла и четырех будущих статей; источники сохранены для редакционной проверки.",
+  "articles": [
+    {
+      "campaign_id": "ai-content-labels",
+      "article": "articles/dzen/articles/2026-11-10-ai-content-labels.md",
+      "fact_checked_at": "2026-12-14",
+      "fact_review_due": null,
+      "source_footer": "## Источники и дата проверки\n\nИсточники проверены 14 декабря 2026 года. Перед изменениями сайта сверяйте актуальные правила конкретной функции Google.\n\n- [Руководство Google об ИИ-контенте](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content)\n- [Журнал обновлений Search Central](https://developers.google.com/search/updates)\n",
+      "source_urls": [
+        "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content",
+        "https://developers.google.com/search/updates"
+      ],
+      "article_sha256_before": "72bb5e0bac2f1786927693205e6ffb80f12d34da1672e92ba186025b8f2d442a",
+      "article_sha256_after": "7330957d8f7c23dea0fddb76601e20d4a6528565c8f06c6d5fcc9066080fbc77"
+    },
+    {
+      "campaign_id": "market-benchmark-check",
+      "article": "articles/dzen/articles/2026-11-13-market-benchmark-check.md",
+      "fact_checked_at": "2026-10-15",
+      "fact_review_due": "2026-12-17",
+      "source_footer": "## Источники и дата проверки\n\nМатериал подготовлен на основе источников, проверенных 15 октября 2026 года. Описания функций нужно сверять с актуальной документацией перед применением. Примеры с пометкой «условный» не являются кейсами Марии.\n\n- [Бенчмарки по индустриям в Метрике](https://b2b.yandex.ru/adv/news/benchmarki-po-industriyam-v-metrike)\n",
+      "source_urls": [
+        "https://b2b.yandex.ru/adv/news/benchmarki-po-industriyam-v-metrike"
+      ],
+      "article_sha256_before": "32899c8fdfeb10e45edbab34b1dabb5cdd4709f2ff7a69580c2b79d4abb52a48",
+      "article_sha256_after": "27ee593aa6dfe64f038fb0d45d9705fd96a17e2b7538f781dcb1a2ea5beb56fb"
+    },
+    {
+      "campaign_id": "factory-direct",
+      "article": "articles/dzen/articles/2026-12-22-factory-direct.md",
+      "fact_checked_at": "2026-11-13",
+      "fact_review_due": "2026-12-21",
+      "source_footer": "## Источники\n\n- [Яндекс о продвижении промышленного оборудования](https://b2b.yandex.ru/adv/edu/materials/marketing-promyshlennogo-oborudovaniya).\n- [Справка Яндекс Директа об отчете по поисковым запросам](https://yandex.ru/support/direct/ru/statistics/library/search-queries).\n\nИсточники проверены 13 ноября 2026 года. Пример с цехом условный.\n",
+      "source_urls": [
+        "https://b2b.yandex.ru/adv/edu/materials/marketing-promyshlennogo-oborudovaniya",
+        "https://yandex.ru/support/direct/ru/statistics/library/search-queries"
+      ],
+      "article_sha256_before": "f61bb84cbc403f43eed77b89575505abba547dccb14fd5a9d1d5d4ffa0b22c14",
+      "article_sha256_after": "a79fc4f540e7b6686f9d0ca2060197de3d6e249b60e234763375751098ac31e5"
+    },
+    {
+      "campaign_id": "direct-no-leads",
+      "article": "articles/dzen/articles/2026-12-25-direct-no-leads.md",
+      "fact_checked_at": "2026-11-13",
+      "fact_review_due": "2026-12-24",
+      "source_footer": "## Источники\n\n- [Метрика. Проверка цели](https://yandex.ru/support/metrica/ru/general/check-goal).\n- [Директ. Отчет по поисковым запросам](https://yandex.ru/support/direct/ru/statistics/library/search-queries).\n\nИсточники проверены 13 ноября 2026 года. Пример с насосами условный.\n",
+      "source_urls": [
+        "https://yandex.ru/support/metrica/ru/general/check-goal",
+        "https://yandex.ru/support/direct/ru/statistics/library/search-queries"
+      ],
+      "article_sha256_before": "a1c2c994ff1803b1f34d53f50cac45182a4f0df95f3d3a5eb19dc0fafd0dd24d",
+      "article_sha256_after": "44258d97df3c971a07e875d5b687c0b18a2d5dae7fa90e6c91de47c1b4f54001"
+    },
+    {
+      "campaign_id": "direct-first-budget",
+      "article": "articles/dzen/articles/2026-12-29-direct-first-budget.md",
+      "fact_checked_at": "2026-11-13",
+      "fact_review_due": "2026-12-28",
+      "source_footer": "## Источники\n\n- [Яндекс о стоимости контекстной рекламы](https://b2b.yandex.ru/adv/edu/materials/kontekstnaya-reklama-cena).\n- [Справка Директа о бюджетах в стратегиях](https://yandex.ru/support/direct/ru/strategies/budgets-in-strategies).\n\nИсточники проверены 13 ноября 2026 года. Все суммы в примере условные.\n",
+      "source_urls": [
+        "https://b2b.yandex.ru/adv/edu/materials/kontekstnaya-reklama-cena",
+        "https://yandex.ru/support/direct/ru/strategies/budgets-in-strategies"
+      ],
+      "article_sha256_before": "ffb7162597a78a886a961bc3585d8067e49880136fc5f5305828d8222590c5af",
+      "article_sha256_after": "71e1ba8598355f266e3b34662d57a35ebb5ce54ca73ed3f5e2b5b70d716a4100"
+    }
+  ],
+  "blog": {
+    "url": "https://blog.mkekspert.ru/articles/ai-content-labels.html",
+    "commit": "73bb90b1bceb2d15f0a0e20508fbfbf4b010e68e",
+    "parent": "25b14984ba878bb29061e2912124b8ac067ed1d0",
+    "page_sha256": "0201e8a169820ab8151972452c8a89c91d622e8d0015dd1da4ee52d55cdb9df6",
+    "only_target_page_changed": true,
+    "public_verification": "passed",
+    "verified_at": "2026-12-16T09:10:25.327695+00:00",
+    "http_status": 200,
+    "source_footer_absent": true,
+    "public_page_sha256": "0201e8a169820ab8151972452c8a89c91d622e8d0015dd1da4ee52d55cdb9df6",
+    "commit_verified": true
+  },
+  "dzen": {
+    "url": "https://dzen.ru/a/ayDnTMhpqGXsWzqa",
+    "edit_status": "blocked_by_browser_site_safety_policy",
+    "manual_action": "Удалить раздел «Источники и дата проверки» до конца текста статьи и сохранить изменения.",
+    "policy_bypass_attempts": 0
+  },
+  "queues_unchanged": true,
+  "rss_unchanged": true,
+  "dates_and_covers_preserved": true,
+  "new_sends": 0
+}

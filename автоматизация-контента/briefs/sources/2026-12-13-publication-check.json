@@ -1,0 +1,45 @@
+{
+  "checked_at": "2026-12-13T05:11:30.249004+00:00",
+  "campaign_id": "llms-txt-limits",
+  "title": "Нужен ли сайту llms.txt: где заканчиваются обещания GEO",
+  "scheduled_dzen": "2026-12-11T12:00:00+05:00",
+  "blog_published_at": "2026-12-11T07:04:32+00:00",
+  "blog": {
+    "url": "https://blog.mkekspert.ru/articles/llms-txt-limits.html",
+    "http_status": 200,
+    "response_sha256": "9f439713f9154880efca94556933d1089b9d60dacd21ad1c2483c33498974d5e",
+    "full_title_present": true
+  },
+  "rss": {
+    "url": "https://blog.mkekspert.ru/dzen-feed.xml",
+    "http_status": 200,
+    "response_sha256": "8a3b02451345d8c851989f1b453954ac180c04ceec6117a04827294e3972e265",
+    "matching_guid_count": 1,
+    "items": [
+      {
+        "guid": "mkekspert-dzen-llms-txt-limits",
+        "title": "Нужен ли сайту llms.txt: где заканчиваются обещания GEO",
+        "link": "https://blog.mkekspert.ru/articles/llms-txt-limits.html",
+        "pubDate": "Fri, 11 Dec 2026 07:04:32 +0000"
+      }
+    ]
+  },
+  "dzen_export": {
+    "url": "https://dzen.ru/api/v3/launcher/export?channel_name=klientyandtrafik",
+    "http_status": 200,
+    "response_sha256": "2b6c6724f0170f578d6c703bfa45530e31140c3c933a3b968dd35693534972f8",
+    "exact_title_match_count": 1,
+    "matches": [
+      {
+        "id": "-5838841934474804784",
+        "title": "Нужен ли сайту llms.txt: где заканчиваются обещания GEO",
+        "share_link": "https://dzen.ru/a/axuhNSaAsBK9mswB"
+      }
+    ]
+  },
+  "dzen_url": "https://dzen.ru/a/axuhNSaAsBK9mswB",
+  "dzen_rss_pending": false,
+  "new_sends": 0,
+  "teasers_enabled": false,
+  "original_dates_preserved": true
+}
