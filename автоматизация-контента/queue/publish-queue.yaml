@@ -789,16 +789,16 @@ items:
   topic_approved_at: '2026-11-13'
   approval_source: Мария, ответ «норм» на три темы, заголовки и обложки 13 ноября
     2026
-  fact_checked_at: '2026-11-13'
+  fact_checked_at: '2026-12-28'
   dzen_url: ''
   dzen_article: articles/dzen/articles/2026-12-29-direct-first-budget.md
   scheduled_dzen: '2026-12-29T12:00:00+05:00'
-  fact_review_due: '2026-12-28'
   teasers_enabled: false
   teasers_disabled_reason: Тема раскрыта в самостоятельных постах Telegram и VK.
   standalone_post_ids:
   - daily-direct-first-budget-tg
   - daily-direct-first-budget-vk
+  fact_review_note: briefs/2026-12-28-fact-review.md
 - id: personal-two-busy-days-2026-11-18
   status: published
   topic: Два дня получились какие-то сонно-тошные. А событий за них куча.
