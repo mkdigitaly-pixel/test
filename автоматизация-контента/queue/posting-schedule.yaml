@@ -1303,8 +1303,9 @@ slots:
 - date: '2026-12-29'
   time: '12:00'
   action: publish_dzen
-  status: scheduled
+  status: done
   campaign_id: direct-first-budget
+  completed_at: '2026-12-29T12:04:32.339963+05:00'
 - date: '2026-11-18'
   time: '18:00'
   timezone: Asia/Yekaterinburg
