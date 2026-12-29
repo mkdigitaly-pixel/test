@@ -1,0 +1,12 @@
+{
+  "checked_date": "2026-12-28",
+  "campaign_id": "direct-first-budget",
+  "scheduled_dzen": "2026-12-29T12:00:00+05:00",
+  "sources": [
+    {"url": "https://yandex.ru/support/direct/ru/strategies/budgets-in-strategies", "claims": ["В Директе доступны недельный бюджет и бюджет на период."]},
+    {"url": "https://b2b.yandex.ru/adv/edu/materials/kontekstnaya-reklama-cena", "claims": ["При расчете расходов учитывают параметры продвижения."]}
+  ],
+  "conditional_example": true,
+  "teasers_enabled": false,
+  "fact_review_due_completed": "2026-12-28"
+}

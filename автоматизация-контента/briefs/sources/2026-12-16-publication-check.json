@@ -1,0 +1,49 @@
+{
+  "checked_at": "2026-12-16T04:40:05.831446+00:00",
+  "campaign_id": "ai-content-labels",
+  "title": "Нужна ли специальная маркировка ИИ-текстов: как проверять SEO-новости",
+  "scheduled_dzen": "2026-12-15T12:00:00+05:00",
+  "blog_published_at": "2026-12-15T07:04:32+00:00",
+  "blog": {
+    "url": "https://blog.mkekspert.ru/articles/ai-content-labels.html",
+    "http_status": 200,
+    "response_sha256": "0a7a6660483b57d9e104e5037a6903f7e8122f75dc8090db2067de55cf055f1c",
+    "full_title_present": true
+  },
+  "rss": {
+    "url": "https://blog.mkekspert.ru/dzen-feed.xml",
+    "http_status": 200,
+    "response_sha256": "8ccf8a27b3aadb8a4736fd4bba31ab07c7355dd74751b7837964927f263db577",
+    "matching_guid_count": 1,
+    "items": [
+      {
+        "guid": "mkekspert-dzen-ai-content-labels",
+        "title": "Нужна ли специальная маркировка ИИ-текстов: как проверять SEO-новости",
+        "link": "https://blog.mkekspert.ru/articles/ai-content-labels.html",
+        "pubDate": "Tue, 15 Dec 2026 07:04:32 +0000"
+      }
+    ]
+  },
+  "dzen_export": {
+    "url": "https://dzen.ru/api/v3/launcher/export?channel_name=klientyandtrafik",
+    "http_status": 200,
+    "response_sha256": "ff9fcd8eb7cf46f7766f0d88d6b1d33bf09639c8c39dbf80bf2f6301908d3c6e",
+    "exact_title_match_count": 1,
+    "matches": [
+      {
+        "id": "2344069063514937543",
+        "title": "Нужна ли специальная маркировка ИИ-текстов: как проверять SEO-новости",
+        "share_link": "https://dzen.ru/a/ayDnTMhpqGXsWzqa"
+      }
+    ]
+  },
+  "dzen_url": "https://dzen.ru/a/ayDnTMhpqGXsWzqa",
+  "dzen_rss_pending": false,
+  "new_sends": 0,
+  "teasers_enabled": false,
+  "original_dates_preserved": true,
+  "material_sha256": {
+    "articles/dzen/articles/2026-11-10-ai-content-labels.md": "72bb5e0bac2f1786927693205e6ffb80f12d34da1672e92ba186025b8f2d442a",
+    "assets/covers/ai-content-labels.jpg": "3c1d80df5864e8b7c7ea37f7349a32efabcc8ba38d51e5f0725919e80523e69c"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "checked_at": "2026-12-24T06:51:53.576769+00:00",
+  "campaign_id": "direct-no-leads",
+  "sources": [
+    {
+      "url": "https://yandex.ru/support/metrica/ru/general/check-goal",
+      "http_status": 200,
+      "response_sha256": "f3f93f35763e92422d70eab48f8941a70824001e0599ca448ce479e1ec15d8c9",
+      "claims": [
+        "В Метрике есть инструкция по проверке срабатывания цели при выполнении целевого действия.",
+        "Цель клика по телефонному номеру фиксирует нажатие, а не состоявшийся разговор."
+      ],
+      "editorial_inferences": [
+        "Срабатывание цели само по себе не подтверждает доставку заявки менеджеру или состоявшийся разговор; эти результаты сверяются отдельно."
+      ]
+    },
+    {
+      "url": "https://yandex.ru/support/direct/ru/statistics/library/search-queries",
+      "http_status": 200,
+      "response_sha256": "db33c652cb8462bf9954742480d54dfd8af0e4efc22498cc869395f7b7aa2196",
+      "claims": [
+        "Отчет относится к поисковым показам и доступен для кампаний с размещением в Поиске.",
+        "Часть запросов объединяется в строке «Другие поисковые запросы»; отчет не дает покомпонентной детализации всей этой строки."
+      ]
+    }
+  ],
+  "scheduled_dzen": "2026-12-25T12:00:00+05:00",
+  "fact_checked_at": "2026-12-24",
+  "completed_fact_review_due": "2026-12-24",
+  "article_sha256_before": "44258d97df3c971a07e875d5b687c0b18a2d5dae7fa90e6c91de47c1b4f54001",
+  "article_sha256": "70d83ed3df39cd955a4b6bbdf14789f30024d9317ffa12080f0d716cebd96d0d",
+  "cover_sha256": "4199774767425e3f47972e9c1b7b300f8a8530cb0731c5e05fbbabff8e5a30d3",
+  "teasers_enabled": false,
+  "published_early": false,
+  "source_archive": "briefs/sources/2026-12-16-editorial-notes-removal.json",
+  "changes": [
+    "Дата проверки обновлена, выполненный due снят с указанием брифа.",
+    "Вводное «я бы» заменено прямым условным действием.",
+    "Заголовок, условный пример, ссылки, оговорки, обложка и слот сохранены."
+  ],
+  "verification": {
+    "network_free_dry_run": "passed",
+    "all_four_queues_and_rss_unchanged_during_dry_run": true,
+    "other_queue_rows_unchanged": true,
+    "public_service_footer_absent": true,
+    "title_and_slot_preserved": true,
+    "conditional_example_preserved": true,
+    "cover_unchanged": true,
+    "editorial_review": "passed: review_no_leads_article; no remarks",
+    "scanner": "unavailable: razdel missing; uvx absent; manual review performed",
+    "html_sha256": "f4d7e8137eef65f8d7636e105751462cb76dbd12c2cf6d338030b08f891c980d"
+  }
+}

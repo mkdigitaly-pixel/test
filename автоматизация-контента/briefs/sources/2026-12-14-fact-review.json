@@ -1,0 +1,45 @@
+{
+  "checked_at": "2026-12-14T04:03:29.772371+00:00",
+  "campaign_id": "ai-content-labels",
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content",
+      "http_status": 200,
+      "response_sha256": "909424fb05ddafeaec122b9515e01b076ff2d1239ffefd74ffce441354abe7a7",
+      "last_updated": "2026-12-01",
+      "claims": [
+        "Рекомендуется давать читателю контекст о создании материала.",
+        "Отдельно описаны требования Merchant Center к ИИ-изображениям и товарным данным.",
+        "Всеобщего требования внедрить один тег во все ИИ-статьи этот документ не устанавливает."
+      ]
+    },
+    {
+      "url": "https://developers.google.com/search/updates",
+      "http_status": 200,
+      "response_sha256": "d39981876c2bd77cec22174b2bd6f59b18f00ff9b278b84d32b4f441a7bca78a",
+      "event_date": "2026-10-01",
+      "claims": [
+        "Руководство дополнено сведениями из Search Quality Raters guidelines; это октябрьское изменение."
+      ]
+    }
+  ],
+  "scheduled_dzen": "2026-12-15T12:00:00+05:00",
+  "article_sha256": "72bb5e0bac2f1786927693205e6ffb80f12d34da1672e92ba186025b8f2d442a",
+  "teasers_enabled": false,
+  "published_early": false,
+  "changes": [
+    "Дата проверки обновлена, выполненный due снят.",
+    "Уточнены дата октябрьского изменения и границы рекомендаций Google Search и правил Merchant Center.",
+    "Повторяющиеся «я бы» заменены действиями; использована е; сохранены тема, заголовок, условный пример, обложка и слот."
+  ],
+  "verification": {
+    "network_free_dry_run": "passed",
+    "queue_and_rss_unchanged": true,
+    "sources_preserved_in_html": true,
+    "title_and_slot_preserved": true,
+    "cover_unchanged": true,
+    "editorial_review": "passed",
+    "editorial_minor_repeat_fixed": true,
+    "scanner": "unavailable: razdel missing; uvx absent; manual review performed"
+  }
+}

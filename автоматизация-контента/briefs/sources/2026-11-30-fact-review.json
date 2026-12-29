@@ -1,0 +1,36 @@
+{
+  "checked_at": "2026-11-30",
+  "campaign_id": "ugc-fresh-data",
+  "scheduled_dzen": "2026-12-01T12:00:00+05:00",
+  "sources": [
+    {
+      "url": "https://developers.google.com/search/docs/appearance/ugc-fresh-data-program",
+      "type": "official_current_documentation",
+      "verified": "Назначение, критерии и порядок участия.",
+      "verbatim_timing_context": "within 72 hours of creation",
+      "timing_note": "Подробности интеграции предоставляют после отбора; в статье сроки не расширялись."
+    },
+    {
+      "url": "https://developers.google.com/search/updates",
+      "event_date": "2026-10-08",
+      "type": "official_documentation_changelog",
+      "verified": "Дата добавления документации; не декабрьская новость."
+    }
+  ],
+  "changes": [
+    "Обновлена дата проверки и снят выполненный due.",
+    "Уточнены условия участия по первоисточнику.",
+    "Убраны повторяющиеся «я бы» и использована е; утвержденные заголовок, тема и слот сохранены."
+  ],
+  "article_sha256": "dcfcb4c85f35551044d1ad16f651c0afdbba6e69bd79720e61673871524ba156",
+  "teasers_enabled": false,
+  "published_early": false,
+  "verification": {
+    "network_free_dry_run": "passed",
+    "queue_and_rss_unchanged": true,
+    "sources_preserved_in_html": true,
+    "title_and_slot_preserved": true,
+    "teasers_enabled": false,
+    "editorial_review": "passed"
+  }
+}

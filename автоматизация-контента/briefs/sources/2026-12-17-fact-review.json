@@ -1,0 +1,45 @@
+{
+  "checked_at": "2026-12-17T04:02:33.639017+00:00",
+  "campaign_id": "market-benchmark-check",
+  "sources": [
+    {
+      "url": "https://yandex.ru/support/metrica/ru/reports/benchmarks-industry",
+      "http_status": 200,
+      "response_sha256": "879dddbdde56bd8dd5cdb2af2209908c1ef6a321ead1d5940a184274f6894341",
+      "claims": [
+        "Сравнение с отраслевой группой основано на агрегированных обезличенных данных.",
+        "Для отраслевых групп рассчитываются медианы и перцентили; данные обновляются еженедельно.",
+        "Доступны визиты, вовлеченность и этапы товарной воронки; отчет требует включенной опции доступа к отчетам по рынку."
+      ]
+    },
+    {
+      "url": "https://b2b.yandex.ru/adv/news/benchmarki-po-industriyam-v-metrike",
+      "http_status": 200,
+      "response_sha256": "15d25b6bcb278ead8bef5780622b82395c8cfde3e28657a505aaeb275358d40b",
+      "claims": [
+        "Отраслевое сравнение помогает разделить объем трафика и эффективность товарной воронки."
+      ],
+      "date_published_metadata": []
+    }
+  ],
+  "scheduled_dzen": "2026-12-18T12:00:00+05:00",
+  "article_sha256": "f871c2acd5584f10915d39b27b0ef139e8347dc94c1da79a23ba97e8c519d86e",
+  "teasers_enabled": false,
+  "published_early": false,
+  "changes": [
+    "Дата проверки обновлена, выполненный due снят.",
+    "Уточнены название и методология действующего отраслевого отчета; старый запуск не представлен новой декабрьской новостью.",
+    "Повторяющиеся «я бы» заменены действиями, исправлена локальная грамматика, использована е.",
+    "Служебные источники и дата фактчекинга остаются только в брифах."
+  ],
+  "verification": {
+    "network_free_dry_run": "passed",
+    "queue_and_rss_unchanged": true,
+    "public_source_footer_absent": true,
+    "title_and_slot_preserved": true,
+    "conditional_example_preserved": true,
+    "cover_unchanged": true,
+    "editorial_review": "passed",
+    "scanner": "unavailable: razdel missing; uvx absent; manual review performed"
+  }
+}
